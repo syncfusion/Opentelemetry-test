@@ -20,7 +20,7 @@ namespace OpenTelemetry
 			var result = CustomerInsightsManager.SetupTelemetry(CustomerInsightPlaform.AwsCloudWatch,"AccessKeyId=<AWS_ACCESS_KEY_ID>;SecretAccessKey=<AWS_SECRET_ACCESS_KEY>;Region=<AWS_REGION>;LogGroupName=<CLOUDWATCH_LOG_GROUP_NAME>");
 
 			// Azure Application Insights
-			var result = CustomerInsightsManager.SetupTelemetry(CustomerInsightPlaform.Azure,"InstrumentationKey=<APPLICATION_INSIGHTS_INSTRUMENTATION_KEY>;IngestionEndpoint=<APPLICATION_INSIGHTS_INGESTION_ENDPOINT>;LiveEndpoint=<APPLICATION_INSIGHTS_LIVE_ENDPOINT>");
+			//var result = CustomerInsightsManager.SetupTelemetry(CustomerInsightPlaform.Azure,"InstrumentationKey=<APPLICATION_INSIGHTS_INSTRUMENTATION_KEY>;IngestionEndpoint=<APPLICATION_INSIGHTS_INGESTION_ENDPOINT>;LiveEndpoint=<APPLICATION_INSIGHTS_LIVE_ENDPOINT>");
 			if (!result.IsValid)
 			{
 				var message = result.Message;
